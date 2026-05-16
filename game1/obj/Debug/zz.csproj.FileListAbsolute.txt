@@ -1,0 +1,14 @@
+C:\Users\ACER\source\repos\game1\bin\Debug\game1.exe.config
+C:\Users\ACER\source\repos\game1\bin\Debug\game1.exe
+C:\Users\ACER\source\repos\game1\bin\Debug\game1.pdb
+C:\Users\ACER\source\repos\game1\bin\Debug\Guna.UI2.dll
+C:\Users\ACER\source\repos\game1\obj\Debug\zz.csproj.AssemblyReference.cache
+C:\Users\ACER\source\repos\game1\obj\Debug\game1.Form1.resources
+C:\Users\ACER\source\repos\game1\obj\Debug\game1.frm1player.resources
+C:\Users\ACER\source\repos\game1\obj\Debug\game1.frmplayer2.resources
+C:\Users\ACER\source\repos\game1\obj\Debug\game1.Properties.Resources.resources
+C:\Users\ACER\source\repos\game1\obj\Debug\zz.csproj.GenerateResource.cache
+C:\Users\ACER\source\repos\game1\obj\Debug\zz.csproj.CoreCompileInputs.cache
+C:\Users\ACER\source\repos\game1\obj\Debug\zz.csproj.CopyComplete
+C:\Users\ACER\source\repos\game1\obj\Debug\game1.exe
+C:\Users\ACER\source\repos\game1\obj\Debug\game1.pdb
